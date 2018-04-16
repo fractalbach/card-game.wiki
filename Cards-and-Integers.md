@@ -76,11 +76,11 @@ Integer | Card Number | Card Suit
 
 
 If you want to print the playing cards, there's always Unicode:
-* https://en.wikipedia.org/wiki/Playing_cards_in_Unicode
+https://en.wikipedia.org/wiki/Playing_cards_in_Unicode
 
 
 Also, look at the official Unicode pdf chart:
-* https://www.unicode.org/charts/PDF/U1F0A0.pdf
+https://www.unicode.org/charts/PDF/U1F0A0.pdf
 
 
 The system above works nicely with these Unicode values,
