@@ -82,6 +82,7 @@ per suit.
 The rank can be found using the modulo operation, and by
 adding 1 at the end.
 > (`n` Div `13`) + 1
+
 The face cards can be changed later if needed, and the numbered values 
 2 through 10 can be left as is.
 Here are some example:
@@ -128,12 +129,13 @@ which also use a similar ordering of suits and ranks.
 * In the example table below, *x* = rank number.
 
 Unicode Range | Our Suit Value | Suit
---|--
+--|--|--
 U+1F0Ax | 0 | ♣ Clubs
 U+1F0Bx | 1 | ♦ Diamonds
 U+1F0Cx | 2 | ♥ Hearts
 U+1F0Dx | 3 | ♠ Spades 
 
+Some of the symbols if you want to copy-paste.
 
 * U+1F0Ax    🂡   🂢   🂣   🂤   🂥   🂦   🂧   🂨   🂩   🂪   🂫   🂬   🂭   🂮   
 * U+1F0Bx     🂱   🂲   🂳   🂴   🂵   🂶   🂷   🂸   🂹   🂺   🂻   🂼   🂽   🂾   
