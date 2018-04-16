@@ -34,7 +34,7 @@ Integer (*n*) Range | *n* div 13 | Suit
 The **rank** of a card is the number or face card value.  There are 13 ranks
 per suit. This can be calculated from our integer representation using the modulo operation, and by
 adding 1 at the end.
-> Rank = (*n* Div 13) + 1
+> Rank = (*n* Mod 13) + 1
 
 The face cards can be changed later if needed, and the numbered values 
 2 through 10 can be left as is.
@@ -49,8 +49,8 @@ Here are some example:
 13 | King
 
 
-## Extra Examples
 
+## Extra Examples
 
 Here are some more examples of cards with integers > 13.
 
