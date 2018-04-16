@@ -5,7 +5,6 @@ Cards and Integers
 
 Any of the cards in a standard deck of 52 cards can be
 represented as an integer between 0 and 51, inclusive.
-
 On the page, this will be referred to as the **Integer Representation** of the card,
 or just written as *n*.
 
