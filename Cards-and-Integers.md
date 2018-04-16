@@ -66,16 +66,6 @@ Integer | Card Number | Card Suit
 
 ## Unicode
 
-
-
-If you want to print the playing cards, there's always Unicode:
-https://en.wikipedia.org/wiki/Playing_cards_in_Unicode
-
-
-Also, look at the official Unicode pdf chart:
-https://www.unicode.org/charts/PDF/U1F0A0.pdf
-
-
 The system above works nicely with these Unicode values,
 which also use a similar ordering of suits and ranks.
 
@@ -96,3 +86,9 @@ Some of the symbols if you want to copy-paste.
 * U+1F0Bx     🂱   🂲   🂳   🂴   🂵   🂶   🂷   🂸   🂹   🂺   🂻   🂼   🂽   🂾   
 * U+1F0Cx     🃁   🃂   🃃   🃄   🃅   🃆   🃇   🃈   🃉   🃊   🃋   🃌   🃍   🃎   
 * U+1F0Dx     🃑   🃒   🃓   🃔   🃕   🃖   🃗   🃘   🃙   🃚   🃛   🃜   🃝   🃞   
+
+### Links
+
+* [Wikipedia - Playing cards in Unicode](https://en.wikipedia.org/wiki/Playing_cards_in_Unicode)  has some quick and useful information.
+* [Unicode Official Standard - Playing cards (PDF)](https://www.unicode.org/charts/PDF/U1F0A0.pdf)  is more detailed and official.
+
